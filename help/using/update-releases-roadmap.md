@@ -22,9 +22,9 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1325'
-ht-degree: 88%
+ht-degree: 100%
 ---
 # [!DNL Experience Manager] Roteiro de versões {#aem-releases-roadmap}
 
@@ -61,7 +61,7 @@ As próximas versões do [!DNL Experience Manager] como [!DNL Cloud Service] est
 | Versão de manutenção [29023](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | Atualização automática | 26 a 28 de outubro de 2026 | Atualizado |
 | Lançamento de recurso [2026.10.0](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0) | Ativação do recurso | 29 de outubro de 2026 | Ativado |
 | Versão de manutenção [29251](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | Atualização automática | 9 a 11 de novembro de 2026 | Atualizado |
-| Versão do Recurso [2026.11.0](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Ativação do recurso | 19 de novembro de 2026 | Ativado |
+| Lançamento de recurso [2026.11.0](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Ativação do recurso | 19 de novembro de 2026 | Ativado |
 
 ### Próximas versões do [!DNL Cloud Service] {#upcoming}
 
@@ -69,12 +69,12 @@ As próximas versões do [!DNL Experience Manager] como [!DNL Cloud Service] est
 |---|---|---|---|
 | Versão de manutenção [29643](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | Atualização automática | 7 a 9 de dezembro de 2026 | Destino |
 | Lançamento de recurso 2026.12.0 | Ativação do recurso | 10 de dezembro de 2026 | Destino |
-| Versão de manutenção | Atualização automática | 11-13 de janeiro de 2027 | Destino |
+| Versão de manutenção | Atualização automática | 11 a 13 de janeiro de 2027 | Destino |
 | Versão de manutenção | Atualização automática | 25 a 27 de janeiro de 2027 | Destino |
-| Versão do Recurso 2027.1.0 | Ativação do recurso | 28 de janeiro de 2027 | Destino |
+| Lançamento de recurso 2027.1.0 | Ativação do recurso | 28 de janeiro de 2027 | Destino |
 | Versão de manutenção | Atualização automática | 8 a 10 de fevereiro de 2027 | Destino |
-| Versão de manutenção | Atualização automática | 22-24 de fevereiro de 2027 | Destino |
-| Versão do recurso 2027.2.0 | Ativação do recurso | 25 de fevereiro de 2027 | Destino |
+| Versão de manutenção | Atualização automática | 22 a 24 de fevereiro de 2027 | Destino |
+| Lançamento de recurso 2027.2.0 | Ativação do recurso | 25 de fevereiro de 2027 | Destino |
 
 >[!CAUTION]
 >
@@ -105,9 +105,9 @@ As atualizações de produtos do [!DNL Experience Manager] 6.5 LTS são fornecid
 
 >[!NOTE]
 >
-> A Adobe recomenda adotar cada Service Pack do AEM 6.5 LTS assim que ele estiver disponível. Planeje atualizações trimestrais para se beneficiar dos recursos, aprimoramentos e correções de erros mais recentes.
+> A Adobe recomenda adotar cada Pacote de serviços do AEM 6.5 LTS assim que ele estiver disponível. Planeje atualizações trimestrais para se beneficiar dos recursos, aprimoramentos e correções de erros mais recentes.
 > 
-> As correções de segurança só estão disponíveis para o service pack mais recente.
+> As correções de segurança só estão disponíveis para o pacote de serviços mais recente.
 
 
 ### [!DNL Experience Manager] 6.5 {#aem65}
@@ -121,7 +121,7 @@ As atualizações de produtos do [!DNL Experience Manager] 6.5 são fornecidas p
 | [!DNL Experience Manager] 6.5 [Pacote de serviços 23](https://experienceleague.adobe.com/pt-br/docs/experience-manager-65/content/release-notes/service-pack/6-5-23) | 6.5.23.0 | Pacote de serviços | 22 de maio de 2025 | Ativado |
 | [!DNL Experience Manager] 6.5 [Pacote de serviços 24](https://experienceleague.adobe.com/pt-br/docs/experience-manager-65/content/release-notes/service-pack/6-5-24) | 6.5.24.0 | Pacote de serviços | quinta-feira, 26 de novembro de 2025 | Ativado |
 | [!DNL Experience Manager] 6.5 [Pacote de serviços 25](https://experienceleague.adobe.com/pt-br/docs/experience-manager-65/content/release-notes/service-pack/6-5-25) | 6.5.25.0 | Pacote de serviços | 21 de maio de 2026 | Ativado |
-| [!DNL Experience Manager] 6.5 [Service Pack 26](https://experienceleague.adobe.com/pt-br/docs/experience-manager-65/content/release-notes/release-notes) | 6.5.26.0 | Pacote de serviços | 12 de novembro de 2026 | Destino |
+| [!DNL Experience Manager] 6.5 [Pacote de serviços 26](https://experienceleague.adobe.com/pt-br/docs/experience-manager-65/content/release-notes/release-notes) | 6.5.26.0 | Pacote de serviços | 12 de novembro de 2026 | Destino |
 
 >[!AVAILABILITY]
 >
@@ -136,7 +136,7 @@ As atualizações de produtos do [!DNL Experience Manager] 6.5 são fornecidas p
 >
 > 6.5.26.0 é a última versão do pacote de serviço compatível com o AEM 6.5.
 >
-> Cada Pacote de serviços recebe suporte por até 18 meses a partir de sua liberação, até 28 de fevereiro de 2027. Consulte [Produtos e períodos de suporte técnico](https://helpx.adobe.com/pt/support/programs/eol-matrix.html#cq). Se você tiver aprovado o suporte estendido para 6.5 até fevereiro de 2028, as correções de segurança só estarão disponíveis no último Service Pack 26 lançado.
+> Cada Pacote de serviços recebe suporte por até 18 meses a partir de sua liberação, até 28 de fevereiro de 2027. Consulte [Produtos e períodos de suporte técnico](https://helpx.adobe.com/pt/support/programs/eol-matrix.html#cq). Se você aprovou o suporte estendido para a versão 6.5 até fevereiro de 2028, as correções de segurança estarão disponíveis apenas no último Pacote de serviços lançado, o 26.
 
 >[!NOTE]
 >
