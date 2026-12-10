@@ -21,10 +21,10 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: ht
-source-wordcount: '1325'
-ht-degree: 100%
+source-git-commit: 6818f065d98a8ff072cd44a72ed24da57745dc68
+workflow-type: tm+mt
+source-wordcount: '1342'
+ht-degree: 98%
 ---
 # [!DNL Experience Manager] Roteiro de versões {#aem-releases-roadmap}
 
@@ -61,14 +61,14 @@ As próximas versões do [!DNL Experience Manager] como [!DNL Cloud Service] est
 | Versão de manutenção [29023](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | Atualização automática | 26 a 28 de outubro de 2026 | Atualizado |
 | Lançamento de recurso [2026.10.0](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0) | Ativação do recurso | 29 de outubro de 2026 | Ativado |
 | Versão de manutenção [29251](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | Atualização automática | 9 a 11 de novembro de 2026 | Atualizado |
-| Lançamento de recurso [2026.11.0](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Ativação do recurso | 19 de novembro de 2026 | Ativado |
+| Lançamento de recurso [2026.11.0](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | Ativação do recurso | 19 de novembro de 2026 | Ativado |
+| Versão de manutenção [29643](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | Atualização automática | 7 a 9 de dezembro de 2026 | Atualizado |
+| Versão do Recurso [2026.12.0](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Ativação do recurso | 10 de dezembro de 2026 | Ativado |
 
 ### Próximas versões do [!DNL Cloud Service] {#upcoming}
 
 | Versão | Evento | Programação | Status |
 |---|---|---|---|
-| Versão de manutenção [29643](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | Atualização automática | 7 a 9 de dezembro de 2026 | Destino |
-| Lançamento de recurso 2026.12.0 | Ativação do recurso | 10 de dezembro de 2026 | Destino |
 | Versão de manutenção | Atualização automática | 11 a 13 de janeiro de 2027 | Destino |
 | Versão de manutenção | Atualização automática | 25 a 27 de janeiro de 2027 | Destino |
 | Lançamento de recurso 2027.1.0 | Ativação do recurso | 28 de janeiro de 2027 | Destino |
